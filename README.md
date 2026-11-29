@@ -109,6 +109,8 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [sofagent](https://github.com/KongFangXun/sofagent) - Commit-time audit harness for AI coding agents: 28 deterministic, zero-token audit rules over Git diffs (secrets, out-of-scope edits, blind modifications, prompt-injection traces), an HMAC-chained tamper-evident audit history, and a DSH plugin family; installable as a GitHub Action or MCP server.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Sourced database of real-world AI agent security incidents, useful as threat-model input for harness boundaries: sandbox escapes, destructive agent actions, prompt injection via repo content and agent-framework CVEs, each flagged for confirmed harm vs. demonstration only.
 
+- [vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard) - Zero-dependency 20ms pre-launch 14-rule static security scanner + `SKILL.md` catching leaked keys, SQLi, SSRF, wildcard CORS, and missing RLS/JWT auth in AI-generated codebases.
+
 ### Operational Autonomy & Reliability
 
 - [Spend rails for autonomous agents: a number, not a vibe](https://joeyycli.github.io/agent-ops-kit-guide/docs/spend-rails-for-autonomous-agents.html) - A concrete pattern for giving a scheduled agent real purchasing authority without real risk: a per-transaction autonomy line, an escalation threshold, a hard lifetime ceiling, and a transaction ledger as the actual enforcement mechanism instead of relying on the model's judgment.
@@ -165,6 +167,8 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [self-auditing-agent](https://github.com/simin-yuan/self-auditing-agent) - A public audit log of one agent's real task in which every conclusion carries a runnable command and the record keeps the agent's own four bugs, one false positive, and one false discovery it caught itself: a concrete reference for making an agent's claims checkable by a third party and its failures part of the permanent record.
 - [RunLedger](https://github.com/runledger/Runledger) - CI harness that records an agent's tool calls once and replays them in CI, so a PR fails when tool order or a JSON-schema contract breaks, a tool-call budget is exceeded, or a baseline regresses; emits JUnit and HTML reports. This makes harness verification a merge gate.
 - [Don't let the agent grade its own homework](https://jedarden.com/notes/dont-let-the-agent-grade-its-own-homework/) - An agent reporting "done" is the actor grading its own work; the cheap guard is an independent observer — a second agent, a separate tool, or the live artifact — spawned interactively and as a validation gate in a fleet.
+
+- [dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit) - Zero-dependency deterministic `±4`-line verbatim code-citation verifier, consensus fast-path router, and Git ancestry leakage linter for multi-agent debugging and review harnesses (battle-tested on 505 production bugs).
 
 ### Telemetry, Tracing & Performance
 
