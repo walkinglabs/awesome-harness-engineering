@@ -299,6 +299,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Inspectable runtime boundary for exposing a local agent or automation as a keyed LAN capability with target verification, bounded conversations, JSON output, and explicit exit codes.
 - [BrowserAct](https://github.com/browser-act/skills) - Open-source browser automation layer for agents with isolated parallel sessions, multi-account operation, and human handoff when automation is blocked.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates project-specific MCP servers from API contracts and Markdown, with typed tools, specifications, SDK guidance, and project documentation kept together as inspectable source.
+- [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) - MIT SDK for an agent integration layer that keeps OAuth tokens and per-user scoping out of the harness: 1,100+ connectors and 55,000+ tools callable from LangChain, OpenAI Agents SDK, or any MCP client, with tool exposure scoped per agent role through hosted MCP servers.
 
 ### Workflow, Profiles & Asset Management
 
