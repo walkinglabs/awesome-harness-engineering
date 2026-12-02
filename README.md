@@ -232,6 +232,8 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [MAgIC](https://zhiyuanhubj.github.io/MAgIC/) - A benchmark measuring cognition, adaptability, rationality, and collaboration of LLMs in multi-agent systems, useful for evaluating how harnesses coordinate agent interactions and shared state.
 - [WildClawBench](https://github.com/InternLM/WildClawBench) - An in-the-wild benchmark running agents inside a live OpenClaw environment on 60 original tasks including multimodal, long-horizon, and safety-critical scenarios, making harness robustness under real-world conditions directly visible.
 
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - A structured drawing protocol, streaming runner and replayable canvas for comparing visual explanations and interruption behavior; exposes the difference between valid tool-shaped JSON and correct rendered state, with maintainer-run evaluation limits.
 ### Safety, Robustness & Economic Agency
 
 - [ClawWork](https://github.com/HKUDS/ClawWork) - A real-world economic benchmark where AI agents complete professional tasks spanning 44 occupations, earning income while managing token costs and economic solvency, making it a direct test of harness efficiency under resource constraints.
