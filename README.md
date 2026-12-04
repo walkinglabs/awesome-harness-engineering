@@ -311,6 +311,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [AgentPlane](https://github.com/basilisk-labs/agentplane) - Git-native workflow-control harness that stores task records, policy, verification evidence, and closure state as reviewable repository artifacts.
 - [SAKO](https://github.com/Thakay/sako) - Repo-local task ledger and finish gate for Claude Code and Codex sessions: tasks, ownership and check evidence live in plain Markdown files, and SessionStart and Stop hooks check each session in and flag unrecorded work, stale or missing check results, and uncommitted changes before it ends.
 - [harness-scope](https://github.com/shimo4228/harness-scope) - MIT Claude Code mod that scopes a global harness per repo: named profiles in `~/.claude` decide which skills, agents, instruction files and tools each repo loads, with no network requests or model calls.
+- [Atlas](https://github.com/sunwenzhe-git/atlas) - Apache-2.0 repository-level Project Harness for AI-assisted coding: compiles specs and acceptance criteria into repo-local expected assets, then reconciles them against the codebase with deterministic machine gates and E2E acceptance so completion is verified rather than self-reported.
 
 ## Contributing
 
