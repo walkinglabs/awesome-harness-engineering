@@ -87,6 +87,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted knowledge store that lets harnesses retrieve context and persist task handoffs through scoped, expiring MCP grants.
 - [pentimento](https://github.com/kjiwa/pentimento) - Derives status and lineage for the plan files coding agents leave behind, so a later session or its operator can tell which plan finished, which replaced which, and find the decisions inside them.
 - [Threadnote](https://github.com/threadnote/threadnote) - Local-first engineering memory for coding agents, with private session handoffs, reviewed knowledge tied to code citations, and optional Git-backed team sharing.
+- [ColdMemory](https://github.com/ColdStack-dev/coldstack) - Local-first Markdown and repo-doc memory MCP server (pure Python stdlib, zero runtime dependencies) that verifies live `file:line` quotes from disk on every query, tracks a Keyed Decision Ledger (`--why-not`) across compactions, redacts secrets on ingest, and runs single-tool MCP in 234 schema tokens.
 
 ## Constraints, Guardrails & Safe Autonomy
 
