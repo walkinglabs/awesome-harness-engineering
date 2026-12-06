@@ -218,6 +218,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [τ-Bench](https://github.com/sierra-research/tau-bench) - A benchmark that emulates dynamic conversations between a simulated user and a language agent equipped with domain-specific API tools and policy guidelines, making it useful for evaluating harnesses built around structured tool use and policy enforcement.
 - [tau2-bench](https://github.com/sierra-research/tau2-bench) - A benchmark for realistic, multi-step agent tasks where success depends on tool use and execution quality rather than a single-shot answer.
 - [TravelPlanner](https://github.com/OSU-NLP-Group/TravelPlanner) - A benchmark for evaluating LLM agents on tool use and complex planning within multiple constraints, revealing how harness design handles multi-constraint satisfaction and long-horizon planning.
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 
 ### Multi-Agent, General & Interactive
 
