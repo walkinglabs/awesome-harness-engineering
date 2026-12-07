@@ -165,6 +165,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [self-auditing-agent](https://github.com/simin-yuan/self-auditing-agent) - A public audit log of one agent's real task in which every conclusion carries a runnable command and the record keeps the agent's own four bugs, one false positive, and one false discovery it caught itself: a concrete reference for making an agent's claims checkable by a third party and its failures part of the permanent record.
 - [RunLedger](https://github.com/runledger/Runledger) - CI harness that records an agent's tool calls once and replays them in CI, so a PR fails when tool order or a JSON-schema contract breaks, a tool-call budget is exceeded, or a baseline regresses; emits JUnit and HTML reports. This makes harness verification a merge gate.
 - [Don't let the agent grade its own homework](https://jedarden.com/notes/dont-let-the-agent-grade-its-own-homework/) - An agent reporting "done" is the actor grading its own work; the cheap guard is an independent observer — a second agent, a separate tool, or the live artifact — spawned interactively and as a validation gate in a fleet.
+- [Alcuin](https://github.com/yungSNAT/Alcuin) - A Rust CLI and stdio MCP server that lets a coding agent send a question and chosen source files to a second model (ChatGPT or the OpenAI API) for review and keeps each answer as a durable session, so the agent is not the only reviewer of its own change.
 
 ### Telemetry, Tracing & Performance
 
@@ -175,6 +176,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [ax](https://github.com/Necmttn/ax) - Local-first telemetry and memory graph for auditing coding-agent sessions, costs, skills, tool usage, and OTLP events across multiple agent runtimes.
 - [traceAI](https://github.com/future-agi/traceAI) - Apache-2.0 OpenTelemetry instrumentation for 50+ AI frameworks across Python, TypeScript, Java and C# that records LLM calls, tool calls, retrieval and agent steps as standard spans, so harness traces stay portable to any OTel backend.
 - [Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise) - Anthropic on how runtime configuration can move coding benchmark scores by more than many leaderboard gaps.
+- [BigSister](https://github.com/yungSNAT/BigSister) - Reports where a coding agent's tokens and checks went from the transcripts it already saves, without instrumenting the harness and without printing message text.
 
 ## Benchmarks
 
