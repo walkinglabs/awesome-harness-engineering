@@ -123,6 +123,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 
 - [AGENTS.md](https://github.com/agentsmd/agents.md) - A lightweight open format for repo-local instructions that tell agents how to work inside a codebase.
 - [agent.md](https://github.com/agentmd/agent.md) - A related standardization effort for machine-readable agent instructions across projects and tools.
+- [TASKS.md](https://github.com/taskade/tasks.md) - An open Markdown format for the build ledger a coding agent keeps in the repo: each clause of the request with its state, the decisions and exclusions, and evidence for every built clause, so a new session or another agent resumes from the file instead of the context window.
 
 ### Spec-Driven Development
 
