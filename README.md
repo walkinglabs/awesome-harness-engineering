@@ -157,6 +157,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 
 ### Verification & Quality Gates
 
+- [ShardEval](https://github.com/aniketatgithub/shardeval) - Shards existing eval tasks into multi-turn conversations and gates CI on the FULL vs CONCAT vs SHARDED accuracy drop, so a harness that only passes fully-specified prompts fails the build.
 - [Agent Role Contracts (ARC)](https://github.com/suirindo/agent-role-contracts) - Offline Node.js preflight checks for declared coding-agent write scopes, separate read-only review roles, and handoffs. Produces deterministic failures for inconsistent declarations; runtime enforcement stays with the host.
 - [Assessing internal quality while coding with an agent](https://martinfowler.com/articles/exploring-gen-ai/ccmenu-quality.html) - Thoughtworks on moving quality checks into the loop instead of relying on after-the-fact manual review.
 - [Better Harness](https://github.com/QoderAI/better-harness) - Reviewer for coding-agent workflows that turns repository and session evidence into prioritized, verifiable harness improvements while keeping unobserved behavior explicit.
