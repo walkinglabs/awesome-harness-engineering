@@ -299,6 +299,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Inspectable runtime boundary for exposing a local agent or automation as a keyed LAN capability with target verification, bounded conversations, JSON output, and explicit exit codes.
 - [BrowserAct](https://github.com/browser-act/skills) - Open-source browser automation layer for agents with isolated parallel sessions, multi-account operation, and human handoff when automation is blocked.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates project-specific MCP servers from API contracts and Markdown, with typed tools, specifications, SDK guidance, and project documentation kept together as inspectable source.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single native Rust MCP binary combining background OS accessibility control (AT-SPI2, AXUIElement, UIA), extension-first Chrome automation with `since='latest'` ARIA diffs, and explicit human takeover for auth/2FA without stealing focus.
 
 ### Workflow, Profiles & Asset Management
 
