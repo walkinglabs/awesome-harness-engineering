@@ -182,6 +182,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 
 ### Coding & Terminal Agents
 
+- [ArchEval v1](https://github.com/billwang485/ArchEval-Bench) - 15 computer architecture tasks for testing how agent harnesses manage simulation budgets and collect designs in Harbor for separate evaluation.
 - [EvoClaw: Evaluating AI Agents on Continuous Software Evolution](https://openhands.dev/blog/evoclaw-benchmark) - A benchmark write-up on evaluating agents across dependent milestone sequences from real repository history, surfacing regression accumulation and long-horizon precision loss.
 - [Introducing Terminal-Bench 2.0 and Harbor](https://www.tbench.ai/news/announcement-2-0) - The Terminal-Bench 2.0 announcement, useful for understanding the harder tasks and generalized evaluation harness behind Harbor.
 - [LeetCode-Hard Gym](https://github.com/GammaTauAI/leetcode-hard-gym) - An RL environment interface to LeetCode's submission server for evaluating codegen agents, giving harnesses direct access to execution-based feedback on hard algorithmic problems.
