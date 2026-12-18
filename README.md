@@ -278,6 +278,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [Revo](https://github.com/shyringo/revo) - MIT terminal harness whose unit of continuity is one long-lived agent life rather than a task-scoped session: cognition runs without user input, sleep/wake persists unfinished work and deliveries, and user input preempts in-flight parallel work.
 - [UNCUT](https://github.com/Balanov/uncut) - Inspectable MIT-licensed Go coding-agent harness with full-history requests, untruncated tool results, resumable JSONL sessions, and a reproducible lossless proof suite.
 - [Synaps](https://github.com/HaseebKhalid1507/SynapsCLI) - Rust agent harness for terminal coding agents: parallel subagents, a session daemon that terminals can share and resume, MCP tools, and plugins, across any model.
+- [harness9](https://github.com/ZhangShenao/harness9) - MIT-licensed Go agent harness with a public Go SDK (`github.com/ZhangShenao/harness9/v2`) for embedding its event-driven ReAct loop; the SDK exposes a single-method Provider interface, function-based custom tools, and typed events, with runnable examples for context cancellation, concurrent sessions on one Agent, and tool-error recovery.
 
 ### Multi-Agent Orchestration
 
