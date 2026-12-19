@@ -255,6 +255,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [SWE-ReX](https://github.com/SWE-agent/SWE-ReX) - Sandboxed code execution infrastructure for AI agents, useful when harness work starts to merge into execution runtime design.
 - [Harbor](https://github.com/harbor-framework/harbor) - A generalized harness for evaluating and improving agents at scale, released alongside Terminal-Bench 2.0.
 - [E2B](https://github.com/e2b-dev/E2B) - Apache-2.0 open-source sandboxed code-execution environments purpose-built for AI agents, with isolated runtimes, filesystem/network controls, and session lifecycle primitives for safe autonomous execution.
+- [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) - Native VM manager for running coding agents inside isolated Apple Silicon and Windows VMs, with per-agent filesystem boundaries and network controls — a desktop harness for sandboxed autonomous execution.
 
 ### Coding-Agent Harnesses
 
