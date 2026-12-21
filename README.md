@@ -131,6 +131,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Kibi](https://github.com/Looted/kibi) - Repo-local requirements linked to code and tests, with checks that help coding agents stay aligned with project intent.
 - [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) - Thoughtworks on why strong specs make AI-assisted software delivery more dependable.
 - [Archcore](https://github.com/archcore-ai/archcore) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
+- [TDLE (Truth-Driven Lifecycle Engineering)](https://github.com/HugoSkylight/truth-driven-lifecycle-engineering) - Zero-reverse-dependency spec-driven governance and harness toolkit for Claude Code, Codex, and OpenCode: progressive 4-tier SSOT adoption, AST-level anti-hollow-test verification (`ssot-lint`), stateless cross-model peer review (`ssotctl peer`), and subtraction-first rule pruning (`retro`) with holdout validation.
 
 ### Operating Principles & Human Oversight
 
