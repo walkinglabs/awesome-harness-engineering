@@ -116,6 +116,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [How to add a circuit breaker to an AI agent loop](https://www.robatdasorvi.com/chapters/ai-agents/why-every-agentic-loop-needs-a-circuit-breaker-and-how-i-built-one) - Post-incident write-up from a scheduled agent whose lockout check fired while the loop ran 3.5 more days, then a second incident where detection missed entirely; argues for a global action integral, a duration bound, a process exit with a human-cleared sentinel, and tripping on missing success rather than only on known failure screens.
 - [What breaks when you run twenty agents at once](https://jedarden.com/notes/what-breaks-at-twenty-agents/) - Failure taxonomy from a year of unattended coding-agent fleets: eight ways a fleet dies, none of them the model, and the operational discipline they add up to.
 - [Decomposition is concurrency control](https://jedarden.com/guides/workflow/#s06-decomposition-is-concurrency-control) - Cutting work into tasks is also choosing the concurrency: a design-time file partition ("Owns" lines) serialises overlapping tasks through dependency edges instead of runtime negotiation.
+- [oxid](https://github.com/ops0-ai/oxid) - Open-source IaC engine for agents that takes per-resource state locks, refuses stale plans and records who or what started each Terraform or OpenTofu run and why.
 
 ## Specs, Agent Files & Workflow Design
 
