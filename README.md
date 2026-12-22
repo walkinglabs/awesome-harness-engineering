@@ -123,6 +123,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 
 - [AGENTS.md](https://github.com/agentsmd/agents.md) - A lightweight open format for repo-local instructions that tell agents how to work inside a codebase.
 - [agent.md](https://github.com/agentmd/agent.md) - A related standardization effort for machine-readable agent instructions across projects and tools.
+- [Trodden](https://github.com/pzzaworks/trodden) - Rust CLI that mines agent session logs for files agents looked for and never found, and keeps signs to the real ones in the repo's instruction file, so later sessions skip the same wrong guess.
 
 ### Spec-Driven Development
 
@@ -131,6 +132,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Kibi](https://github.com/Looted/kibi) - Repo-local requirements linked to code and tests, with checks that help coding agents stay aligned with project intent.
 - [Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) - Thoughtworks on why strong specs make AI-assisted software delivery more dependable.
 - [Archcore](https://github.com/archcore-ai/archcore) - Spec-driven development and context engineering for Claude Code, Cursor, Codex, and GitHub Copilot — backed by project context in Git.
+- [Unsaid](https://github.com/pzzaworks/unsaid) - Rust CLI that runs one prompt across several coding agents and lists the decisions it left open, so they can be settled in the spec before an agent settles them silently.
 
 ### Operating Principles & Human Oversight
 
@@ -165,6 +167,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [self-auditing-agent](https://github.com/simin-yuan/self-auditing-agent) - A public audit log of one agent's real task in which every conclusion carries a runnable command and the record keeps the agent's own four bugs, one false positive, and one false discovery it caught itself: a concrete reference for making an agent's claims checkable by a third party and its failures part of the permanent record.
 - [RunLedger](https://github.com/runledger/Runledger) - CI harness that records an agent's tool calls once and replays them in CI, so a PR fails when tool order or a JSON-schema contract breaks, a tool-call budget is exceeded, or a baseline regresses; emits JUnit and HTML reports. This makes harness verification a merge gate.
 - [Don't let the agent grade its own homework](https://jedarden.com/notes/dont-let-the-agent-grade-its-own-homework/) - An agent reporting "done" is the actor grading its own work; the cheap guard is an independent observer — a second agent, a separate tool, or the live artifact — spawned interactively and as a validation gate in a fleet.
+- [Byheart](https://github.com/pzzaworks/byheart) - Rust CLI and stop hook that checks imports an agent wrote without looking them up against the installed packages, and sends the agent back when one does not exist.
 
 ### Telemetry, Tracing & Performance
 
