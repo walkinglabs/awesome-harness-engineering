@@ -77,6 +77,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Writing a good CLAUDE.md](https://www.humanlayer.dev/blog/writing-a-good-claude-md) - A practical guide to creating durable, repo-local instructions that agents can repeatedly follow.
 - [Deterministic Context Routing](https://github.com/ai-erp-collab/deterministic-context-routing) - A context-management methodology that routes only the necessary-and-sufficient context to an agent through a deterministic chain (module registry → wiki → session state), cutting overread and context loss on large, under-documented multi-module codebases.
 - [DevProjex](https://github.com/Avazbek22/DevProjex) - GUI, TUI, CLI, and read-only MCP tooling for selecting and exporting structured codebase context with live preview, secret redaction enforced in MCP mode, Git scopes, token budgets, and syntax-aware compression.
+- [Crawler](https://gitlab.com/YKupriyanov/Crawler) - Open-source CLI and read-only MCP server that answers a code lookup with a folder map, one symbol with all its call sites, or a line range, so the agent does not load whole files into its context window.
 
 ### Memory & Knowledge Systems
 
