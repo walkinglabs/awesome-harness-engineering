@@ -299,6 +299,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Inspectable runtime boundary for exposing a local agent or automation as a keyed LAN capability with target verification, bounded conversations, JSON output, and explicit exit codes.
 - [BrowserAct](https://github.com/browser-act/skills) - Open-source browser automation layer for agents with isolated parallel sessions, multi-account operation, and human handoff when automation is blocked.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates project-specific MCP servers from API contracts and Markdown, with typed tools, specifications, SDK guidance, and project documentation kept together as inspectable source.
+- [browser-sense](https://github.com/Veer376/browser-sense) - Moves waiting on web pages out of the model loop: a listener inside the page queues changes, and a command stays quiet until one arrives, then prints it and exits, so Claude Code wakes up. Covers lists that re-render, the agent's own actions, and changes that arrive while it is busy.
 
 ### Workflow, Profiles & Asset Management
 
