@@ -299,6 +299,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Inspectable runtime boundary for exposing a local agent or automation as a keyed LAN capability with target verification, bounded conversations, JSON output, and explicit exit codes.
 - [BrowserAct](https://github.com/browser-act/skills) - Open-source browser automation layer for agents with isolated parallel sessions, multi-account operation, and human handoff when automation is blocked.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates project-specific MCP servers from API contracts and Markdown, with typed tools, specifications, SDK guidance, and project documentation kept together as inspectable source.
+- [Best MCP Servers](https://github.com/bestmcpservers/best-mcp-servers) - Open-source CC0-1.0 catalog of 257+ official and community Model Context Protocol (MCP) servers with machine-readable JSON metadata, transport/install details, and automated schema validation for discovering and integrating agent tools.
 
 ### Workflow, Profiles & Asset Management
 
