@@ -123,6 +123,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 
 - [AGENTS.md](https://github.com/agentsmd/agents.md) - A lightweight open format for repo-local instructions that tell agents how to work inside a codebase.
 - [agent.md](https://github.com/agentmd/agent.md) - A related standardization effort for machine-readable agent instructions across projects and tools.
+- [Agent Prompt Engineer](https://github.com/DattaDhebe/ape) - Installs reversible project instructions and checks what Codex and Claude Code load in fresh sessions.
 
 ### Spec-Driven Development
 
