@@ -45,6 +45,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Phelan164/codex-howto](https://github.com/Phelan164/codex-howto) - A Codex-focused engineering curriculum with installable skills, repository instructions, scoped permissions, testing, review, orchestration, and reproducible token measurements for building an inspectable coding-agent harness.
 - [hardness1020/awesome-agent-architecture](https://github.com/hardness1020/awesome-agent-architecture) - Trilingual architecture notes and runnable demos covering agent loops, tool execution, memory, permissions, context delivery, and orchestration.
 - [What Is an Agent Harness? Harness Engineering Explained](https://tej.as/blog/what-is-an-agent-harness) - A build-along write-up that grows a TypeScript browser agent from a bare loop that lies about success into a harness with guardrails, context trimming, deterministic trace verification, retries, and harness-handled login, with one branch per step in [basically-ai-harness](https://github.com/TejasQ/basically-ai-harness).
+- [fishmingyu/agent-infra-cookbook](https://github.com/fishmingyu/agent-infra-cookbook) - An interactive 54-lesson course that builds an agent runtime in standard-library Python, with figures you can step through for compaction, sandboxing, durable runs, evaluation and merge queues.
 
 ## Foundations
 
