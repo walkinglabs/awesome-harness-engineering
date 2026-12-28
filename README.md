@@ -139,6 +139,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Anchoring AI to a reference application](https://martinfowler.com/articles/exploring-gen-ai/anchoring-to-reference.html) - Thoughtworks on constraining agents with concrete exemplars so they produce more consistent output.
 - [Humans and Agents in Software Engineering Loops](https://martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html) - A clear mental model for where humans should strengthen the harness instead of micromanaging every artifact.
 - [Claude Code: Best practices for agentic coding](https://code.claude.com/docs) - Anthropic's practical recommendations for repo structure, checkpoints, validation, and delegation in agentic coding workflows.
+- [Manifesto for Operator-Led Software Development](https://operatorled.org/) - CC BY 4.0 principles for keeping a human in charge of coding agents: bounded authority per task, evidence checked against agreed acceptance conditions, a human verdict on each result, and a durable record that persists across sessions, agents, and tools.
 
 ## Evals & Observability
 
