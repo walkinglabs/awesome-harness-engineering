@@ -300,6 +300,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) - Inspectable runtime boundary for exposing a local agent or automation as a keyed LAN capability with target verification, bounded conversations, JSON output, and explicit exit codes.
 - [BrowserAct](https://github.com/browser-act/skills) - Open-source browser automation layer for agents with isolated parallel sessions, multi-account operation, and human handoff when automation is blocked.
 - [Cortex](https://github.com/cortex-docs/cortex) - Generates project-specific MCP servers from API contracts and Markdown, with typed tools, specifications, SDK guidance, and project documentation kept together as inspectable source.
+- [FinHot MCP](https://github.com/wangdada8208/finhot-mcp) - Public MIT-licensed MCP reference server wrapper, OpenAPI 3.1 contract mirror, `SKILL.md` agent guide, methodology spec, and zero-dependency audit scripts (story clustering, Agent Markdown framing safety, HTML budget/a11y) for a free, keyless, read-only bilingual financial news MCP backend (`finhot.wangdada8208.xyz/api/mcp`, 7 tools; hosted backend is closed-source).
 
 ### Workflow, Profiles & Asset Management
 
