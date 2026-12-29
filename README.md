@@ -256,6 +256,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [Harbor](https://github.com/harbor-framework/harbor) - A generalized harness for evaluating and improving agents at scale, released alongside Terminal-Bench 2.0.
 - [E2B](https://github.com/e2b-dev/E2B) - Apache-2.0 open-source sandboxed code-execution environments purpose-built for AI agents, with isolated runtimes, filesystem/network controls, and session lifecycle primitives for safe autonomous execution.
 - [Ailoy](https://github.com/brekkylab/ailoy) - Apache-2.0 SDK for Python, Node.js and Rust that lets developers run an agent’s shell commands and file operations in a dedicated Linux microVM.
+- [Branchkit](https://github.com/jvandenaardweg/branchkit) - Free, open source database branching for your local Postgres. Worktrees give each agent its own files, and Branchkit clones your dev database for each one too, data included, so agents can change, diff and merge data back without breaking each other's work.
 
 ### Coding-Agent Harnesses
 
