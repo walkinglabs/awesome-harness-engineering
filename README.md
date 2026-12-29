@@ -87,6 +87,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted knowledge store that lets harnesses retrieve context and persist task handoffs through scoped, expiring MCP grants.
 - [pentimento](https://github.com/kjiwa/pentimento) - Derives status and lineage for the plan files coding agents leave behind, so a later session or its operator can tell which plan finished, which replaced which, and find the decisions inside them.
 - [Threadnote](https://github.com/threadnote/threadnote) - Local-first engineering memory for coding agents, with private session handoffs, reviewed knowledge tied to code citations, and optional Git-backed team sharing.
+- [MemBridge](https://github.com/longint2/membridge) - Local-first native memory manager and cross-harness sync bridge that discovers, audits, and safely syncs native instruction and memory files (`AGENTS.md`, `CLAUDE.md`, rules, and skills) across Codex, Claude Code, Antigravity, OpenCode, Cursor, Windsurf, and Gemini CLI without an external database.
 
 ## Constraints, Guardrails & Safe Autonomy
 
