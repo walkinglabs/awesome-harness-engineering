@@ -139,6 +139,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Anchoring AI to a reference application](https://martinfowler.com/articles/exploring-gen-ai/anchoring-to-reference.html) - Thoughtworks on constraining agents with concrete exemplars so they produce more consistent output.
 - [Humans and Agents in Software Engineering Loops](https://martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html) - A clear mental model for where humans should strengthen the harness instead of micromanaging every artifact.
 - [Claude Code: Best practices for agentic coding](https://code.claude.com/docs) - Anthropic's practical recommendations for repo structure, checkpoints, validation, and delegation in agentic coding workflows.
+- [3R Harness](https://github.com/cypher256/3r-harness) - CC BY 4.0 methodology for development where people don't read the code: a researched task record before building, review by AI from other companies with explicit stopping criteria, and a small set of decisions that stay with people.
 
 ## Evals & Observability
 
