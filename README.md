@@ -189,6 +189,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [SWE-bench Verified](https://www.swebench.com/) - A strong benchmark for software engineering agents working against real GitHub issues and tests, which makes harness choices around retrieval, patching, and validation highly visible.
 - [Terminal-Bench](https://www.tbench.ai/) - A benchmark suite for terminal-native agents operating in shells, filesystems, and verification-heavy environments, which is especially useful for comparing coding-agent harnesses.
 - [LoopArena](https://github.com/AMAP-ML/LoopArena) - Open benchmark for evaluating models as runtime Controllers around a separate, fixed coding Worker. [Paper](https://huggingface.co/papers/2608.28281) · [ModelScope](https://www.modelscope.cn/papers/2608.28281)
+- [pi-n pytest PR replay](https://github.com/zhexusun10/pi-n/blob/main/benchmark/astra-low-sessions/history/README.md) - Replays a pytest feature across three coding harnesses with a fixed model, held-out upstream tests, blind patch review, and per-run token and timing records.
 
 ### Web, GUI & Computer Use
 
