@@ -81,6 +81,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 ### Memory & Knowledge Systems
 
 - [wiki](https://github.com/plasma-ai/wiki) - Indexed Markdown knowledge bases that give agents incremental project context through deterministic indexes, scoped CLI access, and merge handling for parallel edits.
+- [One Brain, Many Agents](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html) - Write-up of a user-owned Markdown knowledge base shared by Claude Code, Codex and other agents via one MCP server, with review-gated writes, validity windows, evidence labels and four months of usage data.
 - [Data Olympus](https://github.com/knaisoma/data-olympus) - Git-native project knowledge base and MCP server with governed proposal-to-acceptance workflows, validity windows, supersession chains, and retrieval of in-force engineering guidance.
 - [LWC](https://github.com/JanYork/llm-wiki-cli) - Local-first, source-grounded project memory that preserves verified decisions, Plan state, and source-linked Wiki and code context across coding-agent sessions.
 - [OpenViking](https://github.com/volcengine/OpenViking) - Context database that unifies agent memory, knowledge retrieval, and skills behind an MCP-accessible storage layer.
