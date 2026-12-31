@@ -312,6 +312,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [AgentPlane](https://github.com/basilisk-labs/agentplane) - Git-native workflow-control harness that stores task records, policy, verification evidence, and closure state as reviewable repository artifacts.
 - [SAKO](https://github.com/Thakay/sako) - Repo-local task ledger and finish gate for Claude Code and Codex sessions: tasks, ownership and check evidence live in plain Markdown files, and SessionStart and Stop hooks check each session in and flag unrecorded work, stale or missing check results, and uncommitted changes before it ends.
 - [harness-scope](https://github.com/shimo4228/harness-scope) - MIT Claude Code mod that scopes a global harness per repo: named profiles in `~/.claude` decide which skills, agents, instruction files and tools each repo loads, with no network requests or model calls.
+- [Claude Code Breaking Changes](https://github.com/whereisdw/claude-code-breaking-changes) - MIT release-by-release index (`changes.json`, `latest.json`) and Claude Code plugin / `SKILL.md` that quotes official Claude Code release notes verbatim so harness upgrades can verify changed defaults, hooks, permissions, and removals since the installed version.
 
 ## Contributing
 
