@@ -249,6 +249,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [Weave Router](https://github.com/weave-os/router) - Apache-2.0 drop-in proxy for the Anthropic, OpenAI and Gemini APIs that sits under harnesses like Claude Code, Codex, opencode and pi and picks the model for each request with an on-box embedder; self-hostable, BYOK, OTLP traces.
 - [theloop](https://github.com/paveler/theloop) - Apache-2.0 agent-loop engine behind a stateless HTTP API: the harness owns history, approvals, and billing, while write tools return deferred intents, so mutations wait for the harness to approve them.
 - [CUGA](https://github.com/cuga-project/cuga-agent) - IBM Research's Apache-2.0 agent harness on LangGraph: a planner and code-act executor keep intermediate results in variables instead of the prompt, and policies (intent guards, playbooks, tool approval) gate actions with human-in-the-loop approval across API and browser tools.
+- [Temporality](https://github.com/RuslanGabbasov/temporality) - Self-hosted agent runtime and control plane built around a durable Agent Kernel, with Temporal-backed execution, sandboxed tools, policy enforcement, human approvals, full execution traces, and experience that carries across runs.
 
 ### Sandboxes & Execution Infrastructure
 
