@@ -230,6 +230,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [HAL: Holistic Agent Leaderboard](https://hal.cs.princeton.edu/) - A benchmark and leaderboard for agent systems with attention to reliability, cost, and broad task coverage, making it useful for comparing end-to-end harness behavior.
 - [LLM Colosseum Leaderboard](https://github.com/OpenGenerativeAI/llm-colosseum) - A platform that evaluates LLMs by having them fight in Street Fighter III, testing speed, adaptability, and real-time decision-making as proxies for harness responsiveness under tight latency constraints.
 - [MAgIC](https://zhiyuanhubj.github.io/MAgIC/) - A benchmark measuring cognition, adaptability, rationality, and collaboration of LLMs in multi-agent systems, useful for evaluating how harnesses coordinate agent interactions and shared state.
+- [PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap) - A benchmark that evaluates how a model distributes information to sub-agents and writes prompts for multi-agent orchestration. Its 110 scenarios cover 10 loop topologies, and it measures missing or leaked information between roles.
 - [WildClawBench](https://github.com/InternLM/WildClawBench) - An in-the-wild benchmark running agents inside a live OpenClaw environment on 60 original tasks including multimodal, long-horizon, and safety-critical scenarios, making harness robustness under real-world conditions directly visible.
 
 ### Safety, Robustness & Economic Agency
