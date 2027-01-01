@@ -249,6 +249,7 @@ These benchmarks are especially useful when you want to compare harness quality,
 - [Weave Router](https://github.com/weave-os/router) - Apache-2.0 drop-in proxy for the Anthropic, OpenAI and Gemini APIs that sits under harnesses like Claude Code, Codex, opencode and pi and picks the model for each request with an on-box embedder; self-hostable, BYOK, OTLP traces.
 - [theloop](https://github.com/paveler/theloop) - Apache-2.0 agent-loop engine behind a stateless HTTP API: the harness owns history, approvals, and billing, while write tools return deferred intents, so mutations wait for the harness to approve them.
 - [CUGA](https://github.com/cuga-project/cuga-agent) - IBM Research's Apache-2.0 agent harness on LangGraph: a planner and code-act executor keep intermediate results in variables instead of the prompt, and policies (intent guards, playbooks, tool approval) gate actions with human-in-the-loop approval across API and browser tools.
+- [Paddock](https://github.com/wenfengwang/paddock) - Apache-2.0 SDKs and AGPL-3.0 server that run Claude Code, Codex or Pi unmodified as long-lived agents: each agent's instructions, skills, tools and triggers live in a git repository it can commit to, every commit is checked before it goes live and a version that fails to start is rolled back, and webhook and schedule events are stored before delivery so sleeping or crashed agents resume without losing messages.
 
 ### Sandboxes & Execution Infrastructure
 
