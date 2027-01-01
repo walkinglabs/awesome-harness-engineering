@@ -108,6 +108,7 @@ Generic agent tooling is out of scope unless the page directly covers harness de
 - [Odai](https://github.com/orziz/odai) - Cross-host governance layer that binds intent, evidence, authorization, risk, and acceptance to agent execution, with a portable Skill, inspectable DSH runtime, and published version-scoped paired evaluations.
 - [sofagent](https://github.com/KongFangXun/sofagent) - Commit-time audit harness for AI coding agents: 28 deterministic, zero-token audit rules over Git diffs (secrets, out-of-scope edits, blind modifications, prompt-injection traces), an HMAC-chained tamper-evident audit history, and a DSH plugin family; installable as a GitHub Action or MCP server.
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Sourced database of real-world AI agent security incidents, useful as threat-model input for harness boundaries: sandbox escapes, destructive agent actions, prompt injection via repo content and agent-framework CVEs, each flagged for confirmed harm vs. demonstration only.
+- [DrDebits](https://github.com/ryanduguid/DrDebits) - Compliance guardrail guide, deterministic output-contract gate (`drdebits_build gate`), single-use write-action grant/fence/outbox controls, quote-membership checker and 153 Inspect JSONL behaviour-eval samples for AI agents working in Australian tax and advisory workflows (APES 110, TPB Code, AML/CTF); Apache-2.0.
 
 ### Operational Autonomy & Reliability
 
